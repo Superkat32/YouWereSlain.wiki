@@ -1,5 +1,4 @@
-# You Were Slain
-## Death Sound with Resource Packs
+# Death Sound with Resource Packs
 There is a death sound which plays upon death. While silent by default, it is possible to edit it with resource packs. This is a simple tutorial on how to do just that.
 
 ## Example Pack
