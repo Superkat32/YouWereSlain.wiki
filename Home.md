@@ -1,7 +1,7 @@
 # Welcome to the You Were Slain wiki!
 
 ## Modrinth
-This mod is still a work in progress. A Modrinth upload is yet to come.
+WIP
 
 ## Death Screen Customization
 You Were Slain allows you to edit multiple elements of the death screen. While originally supposed to just be a Terraria-styled death screen, it quickly turned into a full on death screen customization mod.
