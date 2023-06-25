@@ -1,9 +1,0 @@
-- Home
-  - Death Screen Customization
-  - In-Depth Config Showcase
-  - The In-game Config
-- Death Sound with Resource Packs
-  - Example Pack
-  - Manual Setup
-- Compatibility
-  - Known Compatibilities and Incompatibilities
