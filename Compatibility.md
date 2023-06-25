@@ -1,5 +1,4 @@
-# You Were Slain
-## Known Compatibilities and Incompatibilities
+# Known Compatibilities and Incompatibilities
 You Were Slain has been tested with multiple death-related mods(e.g. grave mods). This is a list of known compatibilities and incompatibilities. As more mods update to 1.20.0/1.20.1, I will continue to update the compatibility list.
 | Compat.| Name | Author | Notes |
 | :-: | --- | --- | --- |
