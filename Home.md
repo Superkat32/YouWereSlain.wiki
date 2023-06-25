@@ -20,9 +20,6 @@ https://github.com/Superkat32/YouWereSlain/assets/89557012/142926c6-180f-4298-ab
 ## In-Depth Config Showcase
 In this section, you can see more showcases about specific features of You Were Slain.
 
-### The In-game Config
-**INSERT IMAGE OF CONFIG HERE**
-
 #### Respawn Delay
 You Were Slain includes a built in, Terraria-styled respawn delay. You can adjust lots of elements of the respawn delay, including the amount of delay(in seconds), the message that tells you how much time you have left until respawn, and the color of that message!
 <details>
@@ -38,7 +35,11 @@ https://github.com/Superkat32/YouWereSlain/assets/89557012/13c8f2a4-5f98-4879-8c
 
 #### Fading In Text
 You can make text fade in upon death, which allows for extra intensity whenever you die. It can also really help dramatic-ify the death screen(especially on hardcore!).
-  **ADD TEXT FADE IN HERE**
+<details>
+  <summary>Fading In</summary>
+
+https://github.com/Superkat32/YouWereSlain/assets/89557012/aa661ba2-eea1-46ea-acc7-4d13c6e238cb
+</details>
 <details>
   <summary>No Fading In</summary>
 
@@ -101,4 +102,12 @@ Let's say you have disabled the respawn button, title screen button, AND respawn
   <summary>Anti-Softlock</summary>
 
 https://github.com/Superkat32/YouWereSlain/assets/89557012/3db6d845-6f2c-4ae6-87d4-933cdba05cce
+</details>
+
+### The In-game Config
+This is a quick video showing what the in-game config looks like.
+<details>
+  <summary>The Config</summary>
+
+https://github.com/Superkat32/YouWereSlain/assets/89557012/f3615bf3-d977-4f83-9328-b780f33060d9
 </details>
